@@ -40,7 +40,7 @@ header {
     }
 
     nav {
-      display: flex;
+      display: var(--nav-bar-display);
       flex-wrap: wrap;
       gap: 1.5rem;
     }
