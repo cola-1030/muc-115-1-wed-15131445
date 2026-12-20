@@ -2,8 +2,9 @@
 
 div.home {
   display: flex;
-  justify-content: space-between;
-  gap: 2rem;
+  flex-direction: var(--home-flex-direction);
+  justify-content: var(--home-flex-justify-content);
+  gap: var(--home-gap);
 
   > div {
     flex: 1 1 0%;
@@ -14,9 +15,10 @@ div.home {
       display: flex;
       flex-direction: column;
       justify-content: center;
+      align-items: var(--home-text-align-items);
 
       > span {
-        align-self: flex-start;
+        align-self: var(--home-text-align-items, flex-start);
         background-color: var(--primary-color);
         color: var(--white-color);
         padding: 3px 6px;
