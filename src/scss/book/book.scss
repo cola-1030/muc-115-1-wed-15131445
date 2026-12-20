@@ -27,3 +27,13 @@ body {
     scroll-behavior: auto;
   }
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+main.wrapper {
+  overflow-wrap: anywhere;
+}
